@@ -1,0 +1,14 @@
+# Python environment and IDE settings
+.venv/
+venv/
+__pycache__/
+.idea/
+
+# Dataset (too large for GitHub)
+olive_dataset/
+
+# Base model is downloaded automatically by Ultralytics
+yolov8n-cls.pt
+
+# Temporary image saved by the server
+received.jpg
